@@ -1,0 +1,1 @@
+More details on functionalities, styles, and additional modules will be included as development progresses.
