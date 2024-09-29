@@ -1,6 +1,4 @@
-# API Endpoints
-
- ## Available Endpoints
+## Available Endpoints
 | Endpoint              | Description                                            |
 |-----------------------|--------------------------------------------------------|
 | `/api/all`            | Returns all available data types.                     |
